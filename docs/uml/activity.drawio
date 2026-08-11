@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" modified="2026-08-11T21:28:58.457Z" agent="SILIA UML Generator" version="21.0.0">
+  <diagram id="SILIA-activity" name="activity">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;image=data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1300&quot; height=&quot;1100&quot; viewBox=&quot;0 0 1300 1100&quot;&gt;
+  &lt;style&gt;
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+    
+    .lane-bg-1 { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-2 { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-3 { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-4 { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    
+    .lane-header { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #1e293b; text-anchor: middle; }
+    
+    .start-node { fill: #0f172a; stroke: #334155; stroke-width: 2; }
+    .end-node-outer { fill: #ffffff; stroke: #0f172a; stroke-width: 2.5; }
+    .end-node-inner { fill: #0f172a; }
+    
+    .action-user { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 10; }
+    .action-sys { fill: #f0fdf4; stroke: #16a34a; stroke-width: 2; rx: 10; }
+    .action-admin { fill: #fef2f2; stroke: #dc2626; stroke-width: 2; rx: 10; }
+    .action-emp { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 2; rx: 10; }
+    
+    .node-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+    
+    .decision { fill: #fffbe6; stroke: #d97706; stroke-width: 2; }
+    .decision-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #b45309; text-anchor: middle; }
+    
+    .flow-line { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrow-flow); }
+    .condition-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+  &lt;/style&gt;
+
+  &lt;defs&gt;
+    &lt;marker id=&quot;arrow-flow&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;7&quot; markerHeight=&quot;7&quot; orient=&quot;auto-start-reverse&quot;&gt;
+      &lt;path d=&quot;M 0 0 L 10 5 L 0 10 z&quot; fill=&quot;#475569&quot;/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+
+  &lt;rect width=&quot;1300&quot; height=&quot;1100&quot; class=&quot;bg&quot; /&gt;
+
+  &lt;text x=&quot;50&quot; y=&quot;45&quot; class=&quot;title&quot;&gt;Diagramme d'Activité (Activity Diagram)&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;70&quot; class=&quot;subtitle&quot;&gt;Processus complet de déclaration, attribution et traitement d'un sinistre automobile&lt;/text&gt;
+
+  &lt;!-- SWIMLANES --&gt;
+  &lt;rect x=&quot;50&quot; y=&quot;100&quot; width=&quot;290&quot; height=&quot;960&quot; class=&quot;lane-bg-1&quot; /&gt;
+  &lt;text x=&quot;195&quot; y=&quot;130&quot; class=&quot;lane-header&quot;&gt;Assuré (Utilisateur)&lt;/text&gt;
+
+  &lt;rect x=&quot;340&quot; y=&quot;100&quot; width=&quot;300&quot; height=&quot;960&quot; class=&quot;lane-bg-2&quot; /&gt;
+  &lt;text x=&quot;490&quot; y=&quot;130&quot; class=&quot;lane-header&quot;&gt;Système Backend SILIA&lt;/text&gt;
+
+  &lt;rect x=&quot;640&quot; y=&quot;100&quot; width=&quot;300&quot; height=&quot;960&quot; class=&quot;lane-bg-3&quot; /&gt;
+  &lt;text x=&quot;790&quot; y=&quot;130&quot; class=&quot;lane-header&quot;&gt;Administrateur&lt;/text&gt;
+
+  &lt;rect x=&quot;940&quot; y=&quot;100&quot; width=&quot;310&quot; height=&quot;960&quot; class=&quot;lane-bg-4&quot; /&gt;
+  &lt;text x=&quot;1095&quot; y=&quot;130&quot; class=&quot;lane-header&quot;&gt;Employé (Gestionnaire)&lt;/text&gt;
+
+  &lt;!-- START NODE --&gt;
+  &lt;circle cx=&quot;195&quot; cy=&quot;170&quot; r=&quot;12&quot; class=&quot;start-node&quot; /&gt;
+
+  &lt;!-- ACTIONS --&gt;
+  &lt;g transform=&quot;translate(85, 210)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-user&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Connexion à l'espace assuré&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;et choix &quot;Déclarer un sinistre&quot;&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(85, 290)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;55&quot; class=&quot;action-user&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Saisie infos véhicules V1/V2,&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;date, lieu, circonstances &amp;amp; dégâts&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(85, 375)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-user&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Téléversement des photos&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;et du constat amiable&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(380, 375)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;55&quot; class=&quot;action-sys&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Validation, génération N° SIN-2026&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;&amp;amp; enregistrement BDD SQL&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(380, 460)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;45&quot; class=&quot;action-sys&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Statut: &quot;Déclaration envoyée&quot;&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;34&quot; class=&quot;node-text&quot;&gt;&amp;amp; notification à l'assuré&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(680, 460)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-admin&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Supervision globale et&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;attribution du sinistre à l'employé&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(985, 460)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-emp&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Consultation du dossier attribué&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;&amp;amp; examen des véhicules/photos&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(985, 545)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;45&quot; class=&quot;action-emp&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Mise à jour du statut:&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;35&quot; class=&quot;node-text&quot;&gt;&quot;En cours d'expertise&quot;&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;polygon points=&quot;1095,630 1175,665 1095,700 1015,665&quot; class=&quot;decision&quot; /&gt;
+  &lt;text x=&quot;1095&quot; y=&quot;662&quot; class=&quot;decision-text&quot;&gt;Pièces &amp;amp; infos&lt;/text&gt;
+  &lt;text x=&quot;1095&quot; y=&quot;674&quot; class=&quot;decision-text&quot;&gt;suffisantes ?&lt;/text&gt;
+
+  &lt;g transform=&quot;translate(985, 740)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-emp&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Statut: &quot;Informations&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;36&quot; class=&quot;node-text&quot;&gt;complémentaires demandées&quot;&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(85, 740)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;50&quot; class=&quot;action-user&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;22&quot; class=&quot;node-text&quot;&gt;Ajout de nouvelles photos,&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;documents ou observations&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(985, 830)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;55&quot; class=&quot;action-emp&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Saisie de la note d'expertise&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;38&quot; class=&quot;node-text&quot;&gt;&amp;amp; statut: &quot;Acceptée&quot; / &quot;Refusée&quot;&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(985, 915)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;45&quot; class=&quot;action-emp&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Clôture du dossier&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;34&quot; class=&quot;node-text&quot;&gt;&quot;Dossier clôturé&quot;&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(380, 915)&quot;&gt;
+    &lt;rect width=&quot;220&quot; height=&quot;45&quot; class=&quot;action-sys&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;20&quot; class=&quot;node-text&quot;&gt;Journalisation historique&lt;/text&gt;
+    &lt;text x=&quot;110&quot; y=&quot;34&quot; class=&quot;node-text&quot;&gt;claim_status_history&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;circle cx=&quot;195&quot; cy=&quot;937&quot; r=&quot;14&quot; class=&quot;end-node-outer&quot; /&gt;
+  &lt;circle cx=&quot;195&quot; cy=&quot;937&quot; r=&quot;8&quot; class=&quot;end-node-inner&quot; /&gt;
+
+  &lt;!-- FLOW LINES --&gt;
+  &lt;path d=&quot;M 195 182 L 195 210&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 195 260 L 195 290&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 195 345 L 195 375&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 305 400 L 380 400&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 490 430 L 490 460&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 600 482 L 680 482&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 900 485 L 985 485&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 1095 510 L 1095 545&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 1095 590 L 1095 630&quot; class=&quot;flow-line&quot; /&gt;
+
+  &lt;path d=&quot;M 1095 700 L 1095 740&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;text x=&quot;1105&quot; y=&quot;722&quot; class=&quot;condition-text&quot;&gt;Non&lt;/text&gt;
+
+  &lt;path d=&quot;M 985 765 L 305 765&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 195 740 L 195 710 L 1095 710 L 1095 590&quot; class=&quot;flow-line&quot; /&gt;
+
+  &lt;path d=&quot;M 1175 665 L 1235 665 L 1235 857 L 1205 857&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;text x=&quot;1185&quot; y=&quot;658&quot; class=&quot;condition-text&quot;&gt;Oui&lt;/text&gt;
+
+  &lt;path d=&quot;M 1095 885 L 1095 915&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 985 937 L 600 937&quot; class=&quot;flow-line&quot; /&gt;
+  &lt;path d=&quot;M 380 937 L 210 937&quot; class=&quot;flow-line&quot; /&gt;
+
+  &lt;/svg&gt;;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1300" height="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

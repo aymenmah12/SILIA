@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="900" viewBox="0 0 1350 900">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+
+    .node-box { fill: #ffffff; stroke: #334155; stroke-width: 2; rx: 12; filter: drop-shadow(0 6px 12px rgba(0,0,0,0.06)); }
+    .node-header { fill: #1e293b; rx: 10 10 0 0; }
+    .node-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; fill: #ffffff; }
+    .node-stereotype { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-style: italic; fill: #cbd5e1; }
+
+    .art-box { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.5; rx: 8; }
+    .art-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; }
+    .art-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #475569; }
+
+    .conn-line { stroke: #2563eb; stroke-width: 2.2; }
+    .conn-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #1d4ed8; text-anchor: middle; }
+    
+    .protocol-badge { fill: #dbeafe; stroke: #3b82f6; stroke-width: 1; rx: 6; }
+  </style>
+
+  <rect width="1350" height="900" class="bg" />
+
+  <text x="50" y="45" class="title">Diagramme de Déploiement (Deployment Diagram)</text>
+  <text x="50" y="70" class="subtitle">Architecture physique et logicielle de l'application full-stack SILIA</text>
+
+  <!-- NODE 1: CLIENT -->
+  <g transform="translate(60, 150)">
+    <rect width="340" height="650" class="node-box" />
+    <rect width="340" height="45" class="node-header" />
+    <text x="20" y="20" class="node-stereotype">&lt;&lt;Device / Terminal Client&gt;&gt;</text>
+    <text x="20" y="38" class="node-title">Poste Utilisateur / Navigateur Web</text>
+
+    <g transform="translate(20, 70)">
+      <rect width="300" height="150" class="art-box" />
+      <text x="15" y="25" class="art-title">&lt;&lt;Execution Environment&gt;&gt;</text>
+      <text x="15" y="45" class="art-title">Navigateur Web (Chrome, Firefox, Safari)</text>
+      <text x="15" y="70" class="art-sub">• Rendu HTML5 / CSS3 (Tailwind CSS)</text>
+      <text x="15" y="90" class="art-sub">• Moteur JavaScript V8</text>
+      <text x="15" y="110" class="art-sub">• Stockage LocalStorage (Langue &amp; Session)</text>
+      <text x="15" y="130" class="art-sub">• Gestion des formulaires &amp; uploads multipart</text>
+    </g>
+
+    <g transform="translate(20, 240)">
+      <rect width="300" height="370" class="art-box" />
+      <text x="15" y="25" class="art-title">&lt;&lt;Artifact / Web Application&gt;&gt;</text>
+      <text x="15" y="45" class="art-title">Client React Single Page App (Vite Bundle)</text>
+      <text x="15" y="75" class="art-sub">Composants UI :</text>
+      <text x="25" y="95" class="art-sub">- Navbar, Footer, LanguageProvider (FR/AR)</text>
+      <text x="25" y="115" class="art-sub">- AuthContext (Sessions Assuré/Emp/Admin)</text>
+      <text x="25" y="135" class="art-sub">- Login.tsx / Register.tsx</text>
+      <text x="25" y="155" class="art-sub">- NewClaim.tsx (Formulaire sinistre V1/V2)</text>
+      <text x="25" y="175" class="art-sub">- UserClaims.tsx (Liste &amp; filtres)</text>
+      <text x="25" y="195" class="art-sub">- ClaimDetail.tsx (Détail, photos, notes)</text>
+      <text x="25" y="215" class="art-sub">- EmployeeSpace.tsx (Espace gestionnaire)</text>
+      <text x="25" y="235" class="art-sub">- AdminSpace.tsx (Espace administration)</text>
+      <text x="25" y="255" class="art-sub">- Interface utilisateur (React + Vite)</text>
+      <text x="15" y="285" class="art-sub">Communication :</text>
+      <text x="25" y="305" class="art-sub">- Fetch Client API (/lib/api.ts)</text>
+      <text x="25" y="325" class="art-sub">- Envoi des requêtes HTTP JSON &amp; Multipart</text>
+    </g>
+  </g>
+
+  <!-- NODE 2: APP SERVER -->
+  <g transform="translate(500, 150)">
+    <rect width="380" height="650" class="node-box" />
+    <rect width="380" height="45" class="node-header" />
+    <text x="20" y="20" class="node-stereotype">&lt;&lt;Execution Environment / Cloud Container&gt;&gt;</text>
+    <text x="20" y="38" class="node-title">Serveur d'Application (Node.js / Express)</text>
+
+    <g transform="translate(20, 70)">
+      <rect width="340" height="550" class="art-box" />
+      <text x="15" y="25" class="art-title">&lt;&lt;Runtime Environment&gt;&gt;</text>
+      <text x="15" y="45" class="art-title">Node.js Runtime Engine (v20+)</text>
+
+      <g transform="translate(15, 65)">
+        <rect width="310" height="340" fill="#ffffff" stroke="#94a3b8" stroke-width="1" rx="6" />
+        <text x="15" y="25" class="art-title">&lt;&lt;Web Service&gt;&gt; Express.js App (server.ts)</text>
+        <text x="15" y="50" class="art-sub">Modules et Middleware API :</text>
+        <text x="25" y="70" class="art-sub">• Router REST /api/*</text>
+        <text x="25" y="90" class="art-sub">• Middleware Auth JWT / Bcrypt</text>
+        <text x="25" y="110" class="art-sub">• Controller Auth : /api/auth/*</text>
+        <text x="25" y="130" class="art-sub">• Controller Sinistres : /api/claims/*</text>
+        <text x="25" y="150" class="art-sub">• Controller Employés : /api/employees/*</text>
+        <text x="25" y="170" class="art-sub">• Controller Admin : /api/admin/*</text>
+        <text x="25" y="190" class="art-sub">• Gestion des Uploads Multer (Photos/Docs)</text>
+        <text x="15" y="220" class="art-sub">Sécurité &amp; Autorisations :</text>
+        <text x="25" y="240" class="art-sub">• Mots de passe hashés par Bcrypt</text>
+        <text x="25" y="260" class="art-sub">• RBAC (Contrôle d'accès basé sur les rôles)</text>
+        <text x="25" y="280" class="art-sub">• Isolation des sessions Assuré / Emp / Admin</text>
+      </g>
+
+      <g transform="translate(15, 420)">
+        <rect width="310" height="110" fill="#f8fafc" stroke="#94a3b8" stroke-width="1" rx="6" />
+        <text x="15" y="22" class="art-title">&lt;&lt;FileSystem Storage&gt;&gt; Stockage Fichiers</text>
+        <text x="15" y="45" class="art-sub">Dossier : /data/uploads/</text>
+        <text x="15" y="65" class="art-sub">• Stockage physique des photos de véhicules</text>
+        <text x="15" y="85" class="art-sub">• Stockage des constats amiables et documents PDF</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- NODE 3: DATABASE -->
+  <g transform="translate(970, 220)">
+    <rect width="320" height="510" class="node-box" />
+    <rect width="320" height="45" class="node-header" />
+    <text x="20" y="20" class="node-stereotype">&lt;&lt;Database System&gt;&gt;</text>
+    <text x="20" y="38" class="node-title">Serveur de Base de Données SQL</text>
+
+    <g transform="translate(20, 70)">
+      <rect width="280" height="410" class="art-box" />
+      <text x="15" y="25" class="art-title">&lt;&lt;Database Engine&gt;&gt;</text>
+      <text x="15" y="45" class="art-title">Engine SQL (SQLite + sql.js)</text>
+
+      <text x="15" y="80" class="art-sub">Tables de la BDD (schema.sql) :</text>
+      <text x="25" y="105" class="art-sub">1. users (Comptes assurés)</text>
+      <text x="25" y="125" class="art-sub">2. employees (Comptes employés &amp; droits)</text>
+      <text x="25" y="145" class="art-sub">3. admin (Comptes administrateurs)</text>
+      <text x="25" y="165" class="art-sub">4. claims (Sinistres déclarés)</text>
+      <text x="25" y="185" class="art-sub">5. vehicles (Véhicules V1 &amp; V2)</text>
+      <text x="25" y="205" class="art-sub">6. claim_participants (Tiers impliqués)</text>
+      <text x="25" y="225" class="art-sub">7. claim_files (Métadonnées photos/docs)</text>
+      <text x="25" y="245" class="art-sub">8. claim_notes (Observations d'expertise)</text>
+      <text x="25" y="265" class="art-sub">9. claim_status_history (Historique)</text>
+
+      <text x="15" y="300" class="art-sub">Mécanismes d'intégrité :</text>
+      <text x="25" y="325" class="art-sub">• Contraintes Clés Étrangères (FK)</text>
+      <text x="25" y="345" class="art-sub">• Cascade DELETE / SET NULL</text>
+      <text x="25" y="365" class="art-sub">• Index de recherche B-Tree</text>
+      <text x="25" y="385" class="art-sub">• Contraintes d'unicité (Email, Matricule)</text>
+    </g>
+  </g>
+
+  <!-- CONNECTIONS -->
+  <line x1="400" y1="420" x2="500" y2="420" class="conn-line" />
+  <g transform="translate(415, 385)">
+    <rect width="70" height="26" class="protocol-badge" />
+    <text x="35" y="17" class="conn-text">HTTPS / REST</text>
+  </g>
+
+  <line x1="880" y1="420" x2="970" y2="420" class="conn-line" />
+  <g transform="translate(890, 385)">
+    <rect width="70" height="26" class="protocol-badge" />
+    <text x="35" y="17" class="conn-text">SQL / TCP</text>
+  </g>
+
+  </svg>

@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+    .system-box { fill: #ffffff; stroke: #2563eb; stroke-width: 2.5; stroke-dasharray: 6 6; rx: 16; }
+    .system-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #1e3a8a; }
+    
+    .actor-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 12; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.05)); }
+    .actor-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .actor-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #64748b; text-anchor: middle; }
+    
+    .usecase { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.8; rx: 20; }
+    .usecase-admin { fill: #fef2f2; stroke: #dc2626; stroke-width: 1.8; rx: 20; }
+    .usecase-emp { fill: #eef2ff; stroke: #4f46e5; stroke-width: 1.8; rx: 20; }
+    .usecase-common { fill: #f8fafc; stroke: #475569; stroke-width: 1.8; rx: 20; }
+    .uc-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+    
+    .line { stroke: #64748b; stroke-width: 1.5; }
+    .include-line { stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4 4; marker-end: url(#arrow); }
+    .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: bold; fill: #2563eb; text-anchor: middle; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1400" height="950" class="bg" />
+
+  <text x="50" y="45" class="title">Diagramme de Cas d'Utilisation (Use Case Diagram)</text>
+  <text x="50" y="70" class="subtitle">Plateforme SILIA - Système de Déclaration et Suivi des Sinistres Automobiles</text>
+
+  <rect x="280" y="100" width="840" height="810" class="system-box" />
+  <text x="310" y="135" class="system-title">Système SILIA (Gestion des Sinistres Auto)</text>
+
+  <!-- ACTOR 1: Assuré -->
+  <g transform="translate(40, 320)">
+    <rect x="0" y="0" width="180" height="150" class="actor-box" />
+    <circle cx="90" cy="40" r="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+    <path d="M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" />
+    <text x="90" y="136" class="actor-title">Assuré (Utilisateur)</text>
+  </g>
+
+  <!-- ACTOR 2: Employé -->
+  <g transform="translate(1180, 220)">
+    <rect x="0" y="0" width="180" height="150" class="actor-box" />
+    <circle cx="90" cy="40" r="18" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+    <path d="M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120" stroke="#4338ca" stroke-width="2.5" stroke-linecap="round" />
+    <text x="90" y="136" class="actor-title">Employé</text>
+    <text x="90" y="148" class="actor-sub">(Gestionnaire)</text>
+  </g>
+
+  <!-- ACTOR 3: Admin -->
+  <g transform="translate(1180, 580)">
+    <rect x="0" y="0" width="180" height="150" class="actor-box" />
+    <circle cx="90" cy="40" r="18" fill="#fee2e2" stroke="#dc2626" stroke-width="2" />
+    <path d="M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" />
+    <text x="90" y="136" class="actor-title">Administrateur</text>
+    <text x="90" y="148" class="actor-sub">(SILIA Admin)</text>
+  </g>
+
+  <!-- COMMON USE CASES -->
+  <g transform="translate(320, 160)">
+    <rect x="0" y="0" width="220" height="42" class="usecase-common" />
+    <text x="110" y="26" class="uc-text">S'inscrire (Créer compte)</text>
+  </g>
+
+  <g transform="translate(590, 160)">
+    <rect x="0" y="0" width="220" height="42" class="usecase-common" />
+    <text x="110" y="26" class="uc-text">Se connecter (Authentification)</text>
+  </g>
+
+  <g transform="translate(860, 160)">
+    <rect x="0" y="0" width="220" height="42" class="usecase-common" />
+    <text x="110" y="26" class="uc-text">Gérer son profil &amp; mot de passe</text>
+  </g>
+
+  <!-- ASSURÉ USE CASES -->
+  <g transform="translate(320, 260)">
+    <rect x="0" y="0" width="240" height="50" class="usecase" />
+    <text x="120" y="30" class="uc-text">Déclarer un sinistre automobile</text>
+  </g>
+
+  <g transform="translate(320, 360)">
+    <rect x="0" y="0" width="240" height="42" class="usecase" />
+    <text x="120" y="26" class="uc-text">Renseigner infos véhicules (V1/V2)</text>
+  </g>
+
+  <g transform="translate(320, 440)">
+    <rect x="0" y="0" width="240" height="42" class="usecase" />
+    <text x="120" y="26" class="uc-text">Saisir détails, date, lieu &amp; dégâts</text>
+  </g>
+
+  <g transform="translate(320, 520)">
+    <rect x="0" y="0" width="240" height="42" class="usecase" />
+    <text x="120" y="26" class="uc-text">Téléverser photos &amp; constats</text>
+  </g>
+
+  <g transform="translate(320, 620)">
+    <rect x="0" y="0" width="240" height="46" class="usecase" />
+    <text x="120" y="28" class="uc-text">Consulter la liste de mes sinistres</text>
+  </g>
+
+  <g transform="translate(320, 710)">
+    <rect x="0" y="0" width="240" height="46" class="usecase" />
+    <text x="120" y="28" class="uc-text">Suivre l'avancement d'un sinistre</text>
+  </g>
+
+  <g transform="translate(320, 800)">
+    <rect x="0" y="0" width="240" height="46" class="usecase" />
+    <text x="120" y="28" class="uc-text">Ajouter photos/notes complémentaires</text>
+  </g>
+
+  <!-- EMPLOYÉ USE CASES -->
+  <g transform="translate(840, 260)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-emp" />
+    <text x="120" y="28" class="uc-text">Consulter les dossiers attribués</text>
+  </g>
+
+  <g transform="translate(840, 340)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-emp" />
+    <text x="120" y="28" class="uc-text">Examiner les pièces &amp; véhicules</text>
+  </g>
+
+  <g transform="translate(840, 420)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-emp" />
+    <text x="120" y="28" class="uc-text">Mettre à jour le statut du dossier</text>
+  </g>
+
+  <g transform="translate(840, 500)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-emp" />
+    <text x="120" y="28" class="uc-text">Ajouter des observations d'expertise</text>
+  </g>
+
+  <!-- ADMIN USE CASES -->
+  <g transform="translate(840, 600)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-admin" />
+    <text x="120" y="28" class="uc-text">Superviser la totalité des sinistres</text>
+  </g>
+
+  <g transform="translate(840, 680)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-admin" />
+    <text x="120" y="28" class="uc-text">Attribuer un sinistre à un employé</text>
+  </g>
+
+  <g transform="translate(840, 760)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-admin" />
+    <text x="120" y="28" class="uc-text">Gérer l'équipe des employés &amp; droits</text>
+  </g>
+
+  <g transform="translate(840, 840)">
+    <rect x="0" y="0" width="240" height="46" class="usecase-admin" />
+    <text x="120" y="28" class="uc-text">Gérer les comptes assurés &amp; stats</text>
+  </g>
+
+  <!-- CONNECTIONS -->
+  <line x1="220" y1="350" x2="320" y2="181" class="line" />
+  <line x1="220" y1="370" x2="590" y2="181" class="line" />
+  <line x1="220" y1="390" x2="860" y2="181" class="line" />
+
+  <line x1="220" y1="395" x2="320" y2="285" class="line" stroke-width="2" />
+  <line x1="220" y1="410" x2="320" y2="643" class="line" stroke-width="2" />
+  <line x1="220" y1="425" x2="320" y2="733" class="line" stroke-width="2" />
+  <line x1="220" y1="440" x2="320" y2="823" class="line" stroke-width="2" />
+
+  <line x1="440" y1="310" x2="440" y2="360" class="include-line" />
+  <text x="440" y="338" class="label">&lt;&lt;include&gt;&gt;</text>
+
+  <line x1="440" y1="402" x2="440" y2="440" class="include-line" />
+  <text x="440" y="424" class="label">&lt;&lt;include&gt;&gt;</text>
+
+  <line x1="440" y1="482" x2="440" y2="520" class="include-line" />
+  <text x="440" y="504" class="label">&lt;&lt;include&gt;&gt;</text>
+
+  <line x1="1180" y1="280" x2="810" y2="181" class="line" />
+  <line x1="1180" y1="290" x2="1080" y2="283" class="line" stroke-width="2" />
+  <line x1="1180" y1="300" x2="1080" y2="363" class="line" stroke-width="2" />
+  <line x1="1180" y1="310" x2="1080" y2="443" class="line" stroke-width="2" />
+  <line x1="1180" y1="320" x2="1080" y2="523" class="line" stroke-width="2" />
+
+  <line x1="1180" y1="630" x2="1080" y2="181" class="line" />
+  <line x1="1180" y1="640" x2="1080" y2="623" class="line" stroke-width="2" />
+  <line x1="1180" y1="650" x2="1080" y2="703" class="line" stroke-width="2" />
+  <line x1="1180" y1="660" x2="1080" y2="783" class="line" stroke-width="2" />
+  <line x1="1180" y1="670" x2="1080" y2="863" class="line" stroke-width="2" />
+
+  </svg>

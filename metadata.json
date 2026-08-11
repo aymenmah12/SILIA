@@ -1,0 +1,6 @@
+{
+  "name": "SILIA - Gestion des sinistres automobiles",
+  "description": "Application de déclaration et suivi des sinistres automobiles avec espace assuré, employé et administrateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

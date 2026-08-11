@@ -1,0 +1,201 @@
+<mxfile host="app.diagrams.net" modified="2026-08-11T21:28:58.340Z" agent="SILIA UML Generator" version="21.0.0">
+  <diagram id="SILIA-use-case" name="use-case">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;image=data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1400&quot; height=&quot;950&quot; viewBox=&quot;0 0 1400 950&quot;&gt;
+  &lt;style&gt;
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+    .system-box { fill: #ffffff; stroke: #2563eb; stroke-width: 2.5; stroke-dasharray: 6 6; rx: 16; }
+    .system-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 18px; font-weight: bold; fill: #1e3a8a; }
+    
+    .actor-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 12; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.05)); }
+    .actor-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .actor-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #64748b; text-anchor: middle; }
+    
+    .usecase { fill: #f0f9ff; stroke: #0284c7; stroke-width: 1.8; rx: 20; }
+    .usecase-admin { fill: #fef2f2; stroke: #dc2626; stroke-width: 1.8; rx: 20; }
+    .usecase-emp { fill: #eef2ff; stroke: #4f46e5; stroke-width: 1.8; rx: 20; }
+    .usecase-common { fill: #f8fafc; stroke: #475569; stroke-width: 1.8; rx: 20; }
+    .uc-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+    
+    .line { stroke: #64748b; stroke-width: 1.5; }
+    .include-line { stroke: #2563eb; stroke-width: 1.2; stroke-dasharray: 4 4; marker-end: url(#arrow); }
+    .label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: bold; fill: #2563eb; text-anchor: middle; }
+  &lt;/style&gt;
+
+  &lt;defs&gt;
+    &lt;marker id=&quot;arrow&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;
+      &lt;path d=&quot;M 0 0 L 10 5 L 0 10 z&quot; fill=&quot;#2563eb&quot;/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+
+  &lt;rect width=&quot;1400&quot; height=&quot;950&quot; class=&quot;bg&quot; /&gt;
+
+  &lt;text x=&quot;50&quot; y=&quot;45&quot; class=&quot;title&quot;&gt;Diagramme de Cas d'Utilisation (Use Case Diagram)&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;70&quot; class=&quot;subtitle&quot;&gt;Plateforme SILIA - Système de Déclaration et Suivi des Sinistres Automobiles&lt;/text&gt;
+
+  &lt;rect x=&quot;280&quot; y=&quot;100&quot; width=&quot;840&quot; height=&quot;810&quot; class=&quot;system-box&quot; /&gt;
+  &lt;text x=&quot;310&quot; y=&quot;135&quot; class=&quot;system-title&quot;&gt;Système SILIA (Gestion des Sinistres Auto)&lt;/text&gt;
+
+  &lt;!-- ACTOR 1: Assuré --&gt;
+  &lt;g transform=&quot;translate(40, 320)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;180&quot; height=&quot;150&quot; class=&quot;actor-box&quot; /&gt;
+    &lt;circle cx=&quot;90&quot; cy=&quot;40&quot; r=&quot;18&quot; fill=&quot;#e0f2fe&quot; stroke=&quot;#0284c7&quot; stroke-width=&quot;2&quot; /&gt;
+    &lt;path d=&quot;M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120&quot; stroke=&quot;#0284c7&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;136&quot; class=&quot;actor-title&quot;&gt;Assuré (Utilisateur)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ACTOR 2: Employé --&gt;
+  &lt;g transform=&quot;translate(1180, 220)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;180&quot; height=&quot;150&quot; class=&quot;actor-box&quot; /&gt;
+    &lt;circle cx=&quot;90&quot; cy=&quot;40&quot; r=&quot;18&quot; fill=&quot;#e0e7ff&quot; stroke=&quot;#4338ca&quot; stroke-width=&quot;2&quot; /&gt;
+    &lt;path d=&quot;M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120&quot; stroke=&quot;#4338ca&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;136&quot; class=&quot;actor-title&quot;&gt;Employé&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;148&quot; class=&quot;actor-sub&quot;&gt;(Gestionnaire)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ACTOR 3: Admin --&gt;
+  &lt;g transform=&quot;translate(1180, 580)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;180&quot; height=&quot;150&quot; class=&quot;actor-box&quot; /&gt;
+    &lt;circle cx=&quot;90&quot; cy=&quot;40&quot; r=&quot;18&quot; fill=&quot;#fee2e2&quot; stroke=&quot;#dc2626&quot; stroke-width=&quot;2&quot; /&gt;
+    &lt;path d=&quot;M 90 58 L 90 90 M 65 72 L 115 72 M 90 90 L 72 120 M 90 90 L 108 120&quot; stroke=&quot;#dc2626&quot; stroke-width=&quot;2.5&quot; stroke-linecap=&quot;round&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;136&quot; class=&quot;actor-title&quot;&gt;Administrateur&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;148&quot; class=&quot;actor-sub&quot;&gt;(SILIA Admin)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- COMMON USE CASES --&gt;
+  &lt;g transform=&quot;translate(320, 160)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;220&quot; height=&quot;42&quot; class=&quot;usecase-common&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;S'inscrire (Créer compte)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(590, 160)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;220&quot; height=&quot;42&quot; class=&quot;usecase-common&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;Se connecter (Authentification)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(860, 160)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;220&quot; height=&quot;42&quot; class=&quot;usecase-common&quot; /&gt;
+    &lt;text x=&quot;110&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;Gérer son profil &amp;amp; mot de passe&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ASSURÉ USE CASES --&gt;
+  &lt;g transform=&quot;translate(320, 260)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;50&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;30&quot; class=&quot;uc-text&quot;&gt;Déclarer un sinistre automobile&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 360)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;42&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;Renseigner infos véhicules (V1/V2)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 440)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;42&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;Saisir détails, date, lieu &amp;amp; dégâts&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 520)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;42&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;26&quot; class=&quot;uc-text&quot;&gt;Téléverser photos &amp;amp; constats&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 620)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Consulter la liste de mes sinistres&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 710)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Suivre l'avancement d'un sinistre&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(320, 800)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Ajouter photos/notes complémentaires&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- EMPLOYÉ USE CASES --&gt;
+  &lt;g transform=&quot;translate(840, 260)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-emp&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Consulter les dossiers attribués&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 340)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-emp&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Examiner les pièces &amp;amp; véhicules&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 420)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-emp&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Mettre à jour le statut du dossier&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 500)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-emp&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Ajouter des observations d'expertise&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ADMIN USE CASES --&gt;
+  &lt;g transform=&quot;translate(840, 600)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-admin&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Superviser la totalité des sinistres&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 680)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-admin&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Attribuer un sinistre à un employé&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 760)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-admin&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Gérer l'équipe des employés &amp;amp; droits&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;g transform=&quot;translate(840, 840)&quot;&gt;
+    &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;240&quot; height=&quot;46&quot; class=&quot;usecase-admin&quot; /&gt;
+    &lt;text x=&quot;120&quot; y=&quot;28&quot; class=&quot;uc-text&quot;&gt;Gérer les comptes assurés &amp;amp; stats&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CONNECTIONS --&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;350&quot; x2=&quot;320&quot; y2=&quot;181&quot; class=&quot;line&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;370&quot; x2=&quot;590&quot; y2=&quot;181&quot; class=&quot;line&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;390&quot; x2=&quot;860&quot; y2=&quot;181&quot; class=&quot;line&quot; /&gt;
+
+  &lt;line x1=&quot;220&quot; y1=&quot;395&quot; x2=&quot;320&quot; y2=&quot;285&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;410&quot; x2=&quot;320&quot; y2=&quot;643&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;425&quot; x2=&quot;320&quot; y2=&quot;733&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;220&quot; y1=&quot;440&quot; x2=&quot;320&quot; y2=&quot;823&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+
+  &lt;line x1=&quot;440&quot; y1=&quot;310&quot; x2=&quot;440&quot; y2=&quot;360&quot; class=&quot;include-line&quot; /&gt;
+  &lt;text x=&quot;440&quot; y=&quot;338&quot; class=&quot;label&quot;&gt;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&lt;/text&gt;
+
+  &lt;line x1=&quot;440&quot; y1=&quot;402&quot; x2=&quot;440&quot; y2=&quot;440&quot; class=&quot;include-line&quot; /&gt;
+  &lt;text x=&quot;440&quot; y=&quot;424&quot; class=&quot;label&quot;&gt;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&lt;/text&gt;
+
+  &lt;line x1=&quot;440&quot; y1=&quot;482&quot; x2=&quot;440&quot; y2=&quot;520&quot; class=&quot;include-line&quot; /&gt;
+  &lt;text x=&quot;440&quot; y=&quot;504&quot; class=&quot;label&quot;&gt;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&lt;/text&gt;
+
+  &lt;line x1=&quot;1180&quot; y1=&quot;280&quot; x2=&quot;810&quot; y2=&quot;181&quot; class=&quot;line&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;290&quot; x2=&quot;1080&quot; y2=&quot;283&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;300&quot; x2=&quot;1080&quot; y2=&quot;363&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;310&quot; x2=&quot;1080&quot; y2=&quot;443&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;320&quot; x2=&quot;1080&quot; y2=&quot;523&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+
+  &lt;line x1=&quot;1180&quot; y1=&quot;630&quot; x2=&quot;1080&quot; y2=&quot;181&quot; class=&quot;line&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;640&quot; x2=&quot;1080&quot; y2=&quot;623&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;650&quot; x2=&quot;1080&quot; y2=&quot;703&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;660&quot; x2=&quot;1080&quot; y2=&quot;783&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+  &lt;line x1=&quot;1180&quot; y1=&quot;670&quot; x2=&quot;1080&quot; y2=&quot;863&quot; class=&quot;line&quot; stroke-width=&quot;2&quot; /&gt;
+
+  &lt;/svg&gt;;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1300" height="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

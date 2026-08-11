@@ -1,0 +1,160 @@
+<mxfile host="app.diagrams.net" modified="2026-08-11T21:29:07.729Z" agent="SILIA UML Generator" version="21.0.0">
+  <diagram id="SILIA-sequence" name="sequence">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;image=data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1350&quot; height=&quot;1000&quot; viewBox=&quot;0 0 1350 1000&quot;&gt;
+  &lt;style&gt;
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+
+    .participant-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 8; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.05)); }
+    .participant-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .participant-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #64748b; text-anchor: middle; }
+    
+    .lifeline { stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 6 6; }
+    .activation { fill: #e2e8f0; stroke: #475569; stroke-width: 1.5; }
+    
+    .msg-line { stroke: #1e293b; stroke-width: 1.8; marker-end: url(#arrow-sync); }
+    .return-line { stroke: #2563eb; stroke-width: 1.5; stroke-dasharray: 4 4; marker-end: url(#arrow-async); }
+    .msg-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .return-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+    
+    .group-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #475569; }
+  &lt;/style&gt;
+
+  &lt;defs&gt;
+    &lt;marker id=&quot;arrow-sync&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;
+      &lt;path d=&quot;M 0 0 L 10 5 L 0 10 z&quot; fill=&quot;#1e293b&quot;/&gt;
+    &lt;/marker&gt;
+    &lt;marker id=&quot;arrow-async&quot; viewBox=&quot;0 0 10 10&quot; refX=&quot;8&quot; refY=&quot;5&quot; markerWidth=&quot;6&quot; markerHeight=&quot;6&quot; orient=&quot;auto-start-reverse&quot;&gt;
+      &lt;path d=&quot;M 0 0 L 10 5 L 0 10 z&quot; fill=&quot;#2563eb&quot;/&gt;
+    &lt;/marker&gt;
+  &lt;/defs&gt;
+
+  &lt;rect width=&quot;1350&quot; height=&quot;1000&quot; class=&quot;bg&quot; /&gt;
+
+  &lt;text x=&quot;50&quot; y=&quot;45&quot; class=&quot;title&quot;&gt;Diagramme de Séquence (Sequence Diagram)&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;70&quot; class=&quot;subtitle&quot;&gt;Scénario: Déclaration de sinistre auto et mise à jour d'expertise par l'employé&lt;/text&gt;
+
+  &lt;!-- PARTICIPANTS &amp; LIFELINES --&gt;
+  &lt;line x1=&quot;120&quot; y1=&quot;140&quot; x2=&quot;120&quot; y2=&quot;940&quot; class=&quot;lifeline&quot; /&gt;
+  &lt;g transform=&quot;translate(30, 90)&quot;&gt;
+    &lt;rect width=&quot;180&quot; height=&quot;50&quot; class=&quot;participant-box&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;22&quot; class=&quot;participant-title&quot;&gt;: Assuré&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;38&quot; class=&quot;participant-sub&quot;&gt;Utilisateur web&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;line x1=&quot;380&quot; y1=&quot;140&quot; x2=&quot;380&quot; y2=&quot;940&quot; class=&quot;lifeline&quot; /&gt;
+  &lt;g transform=&quot;translate(290, 90)&quot;&gt;
+    &lt;rect width=&quot;180&quot; height=&quot;50&quot; class=&quot;participant-box&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;22&quot; class=&quot;participant-title&quot;&gt;: Client React UI&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;38&quot; class=&quot;participant-sub&quot;&gt;Vite Single Page App&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;line x1=&quot;660&quot; y1=&quot;140&quot; x2=&quot;660&quot; y2=&quot;940&quot; class=&quot;lifeline&quot; /&gt;
+  &lt;g transform=&quot;translate(570, 90)&quot;&gt;
+    &lt;rect width=&quot;180&quot; height=&quot;50&quot; class=&quot;participant-box&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;22&quot; class=&quot;participant-title&quot;&gt;: Express API Backend&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;38&quot; class=&quot;participant-sub&quot;&gt;server.ts / REST Router&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;line x1=&quot;940&quot; y1=&quot;140&quot; x2=&quot;940&quot; y2=&quot;940&quot; class=&quot;lifeline&quot; /&gt;
+  &lt;g transform=&quot;translate(850, 90)&quot;&gt;
+    &lt;rect width=&quot;180&quot; height=&quot;50&quot; class=&quot;participant-box&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;22&quot; class=&quot;participant-title&quot;&gt;: BDD SQL&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;38&quot; class=&quot;participant-sub&quot;&gt;schema.sql (Tables)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;line x1=&quot;1200&quot; y1=&quot;140&quot; x2=&quot;1200&quot; y2=&quot;940&quot; class=&quot;lifeline&quot; /&gt;
+  &lt;g transform=&quot;translate(1110, 90)&quot;&gt;
+    &lt;rect width=&quot;180&quot; height=&quot;50&quot; class=&quot;participant-box&quot; /&gt;
+    &lt;text x=&quot;90&quot; y=&quot;22&quot; class=&quot;participant-title&quot;&gt;: Employé&lt;/text&gt;
+    &lt;text x=&quot;90&quot; y=&quot;38&quot; class=&quot;participant-sub&quot;&gt;Gestionnaire&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- ACTIVATION BARS --&gt;
+  &lt;rect x=&quot;115&quot; y=&quot;170&quot; width=&quot;10&quot; height=&quot;300&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;375&quot; y=&quot;175&quot; width=&quot;10&quot; height=&quot;290&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;655&quot; y=&quot;240&quot; width=&quot;10&quot; height=&quot;200&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;935&quot; y=&quot;270&quot; width=&quot;10&quot; height=&quot;150&quot; class=&quot;activation&quot; /&gt;
+
+  &lt;rect x=&quot;1195&quot; y=&quot;520&quot; width=&quot;10&quot; height=&quot;380&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;375&quot; y=&quot;550&quot; width=&quot;10&quot; height=&quot;340&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;655&quot; y=&quot;580&quot; width=&quot;10&quot; height=&quot;290&quot; class=&quot;activation&quot; /&gt;
+  &lt;rect x=&quot;935&quot; y=&quot;610&quot; width=&quot;10&quot; height=&quot;230&quot; class=&quot;activation&quot; /&gt;
+
+  &lt;!-- MESSAGES --&gt;
+
+  &lt;!-- PHASE 1 --&gt;
+  &lt;text x=&quot;50&quot; y=&quot;160&quot; class=&quot;group-title&quot;&gt;PHASE 1 : Saisie et Soumission du Sinistre Automobile&lt;/text&gt;
+
+  &lt;line x1=&quot;125&quot; y1=&quot;180&quot; x2=&quot;375&quot; y2=&quot;180&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;140&quot; y=&quot;175&quot; class=&quot;msg-text&quot;&gt;1: Remplit formulaire V1/V2, date, lieu &amp;amp; téléverse photos&lt;/text&gt;
+
+  &lt;line x1=&quot;385&quot; y1=&quot;210&quot; x2=&quot;450&quot; y2=&quot;210&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;1.5&quot; /&gt;
+  &lt;line x1=&quot;450&quot; y1=&quot;210&quot; x2=&quot;450&quot; y2=&quot;230&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;1.5&quot; /&gt;
+  &lt;line x1=&quot;450&quot; y1=&quot;230&quot; x2=&quot;385&quot; y2=&quot;230&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;395&quot; y=&quot;225&quot; class=&quot;msg-text&quot;&gt;2: Validation côté client (Champs requis)&lt;/text&gt;
+
+  &lt;line x1=&quot;385&quot; y1=&quot;250&quot; x2=&quot;655&quot; y2=&quot;250&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;245&quot; class=&quot;msg-text&quot;&gt;3: POST /api/claims (JSON)&lt;/text&gt;
+
+  &lt;line x1=&quot;665&quot; y1=&quot;280&quot; x2=&quot;935&quot; y2=&quot;280&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;275&quot; class=&quot;msg-text&quot;&gt;4: INSERT INTO claims, vehicles, claim_files&lt;/text&gt;
+
+  &lt;line x1=&quot;935&quot; y1=&quot;380&quot; x2=&quot;665&quot; y2=&quot;380&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;375&quot; class=&quot;return-text&quot;&gt;5: OK (claim_id, claim_number: SIN-2026-000001)&lt;/text&gt;
+
+  &lt;line x1=&quot;655&quot; y1=&quot;410&quot; x2=&quot;385&quot; y2=&quot;410&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;405&quot; class=&quot;return-text&quot;&gt;6: 201 Created { success: true, claim }&lt;/text&gt;
+
+  &lt;line x1=&quot;375&quot; y1=&quot;440&quot; x2=&quot;125&quot; y2=&quot;440&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;140&quot; y=&quot;435&quot; class=&quot;return-text&quot;&gt;7: Affichage écran de confirmation avec N° Dossier&lt;/text&gt;
+
+
+  &lt;!-- PHASE 2 --&gt;
+  &lt;text x=&quot;50&quot; y=&quot;510&quot; class=&quot;group-title&quot;&gt;PHASE 2 : Traitement d'Expertise et Mise à Jour de Statut par l'Employé&lt;/text&gt;
+
+  &lt;line x1=&quot;1195&quot; y1=&quot;535&quot; x2=&quot;385&quot; y2=&quot;535&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;800&quot; y=&quot;530&quot; class=&quot;msg-text&quot;&gt;8: Sélectionne le dossier attribué dans son espace&lt;/text&gt;
+
+  &lt;line x1=&quot;385&quot; y1=&quot;565&quot; x2=&quot;655&quot; y2=&quot;565&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;560&quot; class=&quot;msg-text&quot;&gt;9: GET /api/claims/:id&lt;/text&gt;
+
+  &lt;line x1=&quot;665&quot; y1=&quot;595&quot; x2=&quot;935&quot; y2=&quot;595&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;590&quot; class=&quot;msg-text&quot;&gt;10: SELECT FROM claims, vehicles, claim_files, notes&lt;/text&gt;
+
+  &lt;line x1=&quot;935&quot; y1=&quot;640&quot; x2=&quot;665&quot; y2=&quot;640&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;635&quot; class=&quot;return-text&quot;&gt;11: Données complètes du sinistre&lt;/text&gt;
+
+  &lt;line x1=&quot;655&quot; y1=&quot;670&quot; x2=&quot;385&quot; y2=&quot;670&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;665&quot; class=&quot;return-text&quot;&gt;12: 200 OK (Claim Details)&lt;/text&gt;
+
+  &lt;line x1=&quot;1195&quot; y1=&quot;710&quot; x2=&quot;385&quot; y2=&quot;710&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;750&quot; y=&quot;705&quot; class=&quot;msg-text&quot;&gt;13: Saisit note d'expertise &amp;amp; change statut &quot;En cours d'expertise&quot;&lt;/text&gt;
+
+  &lt;line x1=&quot;385&quot; y1=&quot;740&quot; x2=&quot;655&quot; y2=&quot;740&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;735&quot; class=&quot;msg-text&quot;&gt;14: PATCH /api/claims/:id/status { status, comment }&lt;/text&gt;
+
+  &lt;line x1=&quot;665&quot; y1=&quot;770&quot; x2=&quot;935&quot; y2=&quot;770&quot; class=&quot;msg-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;765&quot; class=&quot;msg-text&quot;&gt;15: UPDATE claims SET status &amp;amp; INSERT INTO claim_status_history&lt;/text&gt;
+
+  &lt;line x1=&quot;935&quot; y1=&quot;810&quot; x2=&quot;665&quot; y2=&quot;810&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;680&quot; y=&quot;805&quot; class=&quot;return-text&quot;&gt;16: OK (Transaction validée)&lt;/text&gt;
+
+  &lt;line x1=&quot;655&quot; y1=&quot;840&quot; x2=&quot;385&quot; y2=&quot;840&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;400&quot; y=&quot;835&quot; class=&quot;return-text&quot;&gt;17: 200 OK { success: true }&lt;/text&gt;
+
+  &lt;line x1=&quot;385&quot; y1=&quot;870&quot; x2=&quot;1195&quot; y2=&quot;870&quot; class=&quot;return-line&quot; /&gt;
+  &lt;text x=&quot;750&quot; y=&quot;865&quot; class=&quot;return-text&quot;&gt;18: Confirmation du nouveau statut et mise à jour de l'affichage&lt;/text&gt;
+
+  &lt;/svg&gt;;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1300" height="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

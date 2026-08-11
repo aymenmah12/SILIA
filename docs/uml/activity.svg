@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1100" viewBox="0 0 1300 1100">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+    
+    .lane-bg-1 { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-2 { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-3 { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+    .lane-bg-4 { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+    
+    .lane-header { font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: bold; fill: #1e293b; text-anchor: middle; }
+    
+    .start-node { fill: #0f172a; stroke: #334155; stroke-width: 2; }
+    .end-node-outer { fill: #ffffff; stroke: #0f172a; stroke-width: 2.5; }
+    .end-node-inner { fill: #0f172a; }
+    
+    .action-user { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 10; }
+    .action-sys { fill: #f0fdf4; stroke: #16a34a; stroke-width: 2; rx: 10; }
+    .action-admin { fill: #fef2f2; stroke: #dc2626; stroke-width: 2; rx: 10; }
+    .action-emp { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 2; rx: 10; }
+    
+    .node-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+    
+    .decision { fill: #fffbe6; stroke: #d97706; stroke-width: 2; }
+    .decision-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #b45309; text-anchor: middle; }
+    
+    .flow-line { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrow-flow); }
+    .condition-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+  </style>
+
+  <defs>
+    <marker id="arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1300" height="1100" class="bg" />
+
+  <text x="50" y="45" class="title">Diagramme d'Activité (Activity Diagram)</text>
+  <text x="50" y="70" class="subtitle">Processus complet de déclaration, attribution et traitement d'un sinistre automobile</text>
+
+  <!-- SWIMLANES -->
+  <rect x="50" y="100" width="290" height="960" class="lane-bg-1" />
+  <text x="195" y="130" class="lane-header">Assuré (Utilisateur)</text>
+
+  <rect x="340" y="100" width="300" height="960" class="lane-bg-2" />
+  <text x="490" y="130" class="lane-header">Système Backend SILIA</text>
+
+  <rect x="640" y="100" width="300" height="960" class="lane-bg-3" />
+  <text x="790" y="130" class="lane-header">Administrateur</text>
+
+  <rect x="940" y="100" width="310" height="960" class="lane-bg-4" />
+  <text x="1095" y="130" class="lane-header">Employé (Gestionnaire)</text>
+
+  <!-- START NODE -->
+  <circle cx="195" cy="170" r="12" class="start-node" />
+
+  <!-- ACTIONS -->
+  <g transform="translate(85, 210)">
+    <rect width="220" height="50" class="action-user" />
+    <text x="110" y="22" class="node-text">Connexion à l'espace assuré</text>
+    <text x="110" y="38" class="node-text">et choix "Déclarer un sinistre"</text>
+  </g>
+
+  <g transform="translate(85, 290)">
+    <rect width="220" height="55" class="action-user" />
+    <text x="110" y="22" class="node-text">Saisie infos véhicules V1/V2,</text>
+    <text x="110" y="38" class="node-text">date, lieu, circonstances &amp; dégâts</text>
+  </g>
+
+  <g transform="translate(85, 375)">
+    <rect width="220" height="50" class="action-user" />
+    <text x="110" y="22" class="node-text">Téléversement des photos</text>
+    <text x="110" y="38" class="node-text">et du constat amiable</text>
+  </g>
+
+  <g transform="translate(380, 375)">
+    <rect width="220" height="55" class="action-sys" />
+    <text x="110" y="22" class="node-text">Validation, génération N° SIN-2026</text>
+    <text x="110" y="38" class="node-text">&amp; enregistrement BDD SQL</text>
+  </g>
+
+  <g transform="translate(380, 460)">
+    <rect width="220" height="45" class="action-sys" />
+    <text x="110" y="20" class="node-text">Statut: "Déclaration envoyée"</text>
+    <text x="110" y="34" class="node-text"></text>
+  </g>
+
+  <g transform="translate(680, 460)">
+    <rect width="220" height="50" class="action-admin" />
+    <text x="110" y="22" class="node-text">Supervision globale et</text>
+    <text x="110" y="38" class="node-text">attribution du sinistre à l'employé</text>
+  </g>
+
+  <g transform="translate(985, 460)">
+    <rect width="220" height="50" class="action-emp" />
+    <text x="110" y="22" class="node-text">Consultation du dossier attribué</text>
+    <text x="110" y="38" class="node-text">&amp; examen des véhicules/photos</text>
+  </g>
+
+  <g transform="translate(985, 545)">
+    <rect width="220" height="45" class="action-emp" />
+    <text x="110" y="20" class="node-text">Mise à jour du statut:</text>
+    <text x="110" y="35" class="node-text">"En cours d'expertise"</text>
+  </g>
+
+  <polygon points="1095,630 1175,665 1095,700 1015,665" class="decision" />
+  <text x="1095" y="662" class="decision-text">Pièces &amp; infos</text>
+  <text x="1095" y="674" class="decision-text">suffisantes ?</text>
+
+  <g transform="translate(985, 740)">
+    <rect width="220" height="50" class="action-emp" />
+    <text x="110" y="20" class="node-text">Statut: "Informations</text>
+    <text x="110" y="36" class="node-text">complémentaires demandées"</text>
+  </g>
+
+  <g transform="translate(85, 740)">
+    <rect width="220" height="50" class="action-user" />
+    <text x="110" y="22" class="node-text">Ajout de nouvelles photos,</text>
+    <text x="110" y="38" class="node-text">documents ou observations</text>
+  </g>
+
+  <g transform="translate(985, 830)">
+    <rect width="220" height="55" class="action-emp" />
+    <text x="110" y="20" class="node-text">Saisie de la note d'expertise</text>
+    <text x="110" y="38" class="node-text">&amp; statut: "Acceptée" / "Refusée"</text>
+  </g>
+
+  <g transform="translate(985, 915)">
+    <rect width="220" height="45" class="action-emp" />
+    <text x="110" y="20" class="node-text">Clôture du dossier</text>
+    <text x="110" y="34" class="node-text">"Dossier clôturé"</text>
+  </g>
+
+  <g transform="translate(380, 915)">
+    <rect width="220" height="45" class="action-sys" />
+    <text x="110" y="20" class="node-text">Journalisation historique</text>
+    <text x="110" y="34" class="node-text">claim_status_history</text>
+  </g>
+
+  <circle cx="195" cy="937" r="14" class="end-node-outer" />
+  <circle cx="195" cy="937" r="8" class="end-node-inner" />
+
+  <!-- FLOW LINES -->
+  <path d="M 195 182 L 195 210" class="flow-line" />
+  <path d="M 195 260 L 195 290" class="flow-line" />
+  <path d="M 195 345 L 195 375" class="flow-line" />
+  <path d="M 305 400 L 380 400" class="flow-line" />
+  <path d="M 490 430 L 490 460" class="flow-line" />
+  <path d="M 600 482 L 680 482" class="flow-line" />
+  <path d="M 900 485 L 985 485" class="flow-line" />
+  <path d="M 1095 510 L 1095 545" class="flow-line" />
+  <path d="M 1095 590 L 1095 630" class="flow-line" />
+
+  <path d="M 1095 700 L 1095 740" class="flow-line" />
+  <text x="1105" y="722" class="condition-text">Non</text>
+
+  <path d="M 985 765 L 305 765" class="flow-line" />
+  <path d="M 195 740 L 195 710 L 1095 710 L 1095 590" class="flow-line" />
+
+  <path d="M 1175 665 L 1235 665 L 1235 857 L 1205 857" class="flow-line" />
+  <text x="1185" y="658" class="condition-text">Oui</text>
+
+  <path d="M 1095 885 L 1095 915" class="flow-line" />
+  <path d="M 985 937 L 600 937" class="flow-line" />
+  <path d="M 380 937 L 210 937" class="flow-line" />
+
+  </svg>

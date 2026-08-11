@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1100" viewBox="0 0 1500 1100">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+
+    .class-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 8; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.04)); }
+    .class-box-core { fill: #ffffff; stroke: #2563eb; stroke-width: 2.5; rx: 8; filter: drop-shadow(0 4px 8px rgba(37,99,235,0.08)); }
+    
+    .class-header { fill: #1e293b; rx: 6 6 0 0; }
+    .class-header-core { fill: #1d4ed8; rx: 6 6 0 0; }
+    .class-header-emp { fill: #4338ca; rx: 6 6 0 0; }
+    .class-header-admin { fill: #991b1b; rx: 6 6 0 0; }
+    
+    .header-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+    .header-stereotype { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-style: italic; fill: #cbd5e1; text-anchor: middle; }
+    
+    .attr-text { font-family: 'Consolas', 'Courier New', monospace; font-size: 11px; fill: #334155; }
+    .pk { font-weight: bold; fill: #0284c7; }
+    .fk { font-weight: bold; fill: #d97706; }
+    
+    .divider { stroke: #e2e8f0; stroke-width: 1.5; }
+    
+    .relation-line { stroke: #475569; stroke-width: 1.8; fill: none; }
+    .cardinality { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+    .rel-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-style: italic; fill: #64748b; }
+  </style>
+
+  <rect width="1500" height="1100" class="bg" />
+
+  <text x="50" y="45" class="title">Diagramme de Classes (Class Diagram - Modèle SQL SILIA)</text>
+  <text x="50" y="70" class="subtitle">Entités, attributs, types et relations issus exactement de schema.sql</text>
+
+  <!-- CLASS 1: User -->
+  <g transform="translate(50, 120)">
+    <rect width="260" height="250" class="class-box" />
+    <rect width="260" height="36" class="class-header" />
+    <text x="130" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="130" y="30" class="header-title">User (users)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text">+ nom : VARCHAR(100)</text>
+    <text x="12" y="90" class="attr-text">+ prenom : VARCHAR(100)</text>
+    <text x="12" y="108" class="attr-text">+ email : VARCHAR(150) [UNIQUE]</text>
+    <text x="12" y="126" class="attr-text">+ telephone : VARCHAR(30)</text>
+    <text x="12" y="144" class="attr-text">+ adresse : TEXT</text>
+    <text x="12" y="162" class="attr-text">+ password_hash : VARCHAR(255)</text>
+    <text x="12" y="180" class="attr-text">+ is_active : INT = 1</text>
+    <text x="12" y="198" class="attr-text">+ created_at : DATETIME</text>
+
+    <line x1="0" y1="210" x2="260" y2="210" class="divider" />
+    <text x="12" y="230" class="attr-text">+ createClaim()</text>
+  </g>
+
+  <!-- CLASS 2: Employee -->
+  <g transform="translate(1180, 120)">
+    <rect width="270" height="280" class="class-box" />
+    <rect width="270" height="36" class="class-header-emp" />
+    <text x="135" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="135" y="30" class="header-title">Employee (employees)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text">+ nom : VARCHAR(100)</text>
+    <text x="12" y="90" class="attr-text">+ prenom : VARCHAR(100)</text>
+    <text x="12" y="108" class="attr-text">+ email : VARCHAR(150) [UNIQUE]</text>
+    <text x="12" y="126" class="attr-text">+ telephone : VARCHAR(30)</text>
+    <text x="12" y="144" class="attr-text">+ password_hash : VARCHAR(255)</text>
+    <text x="12" y="162" class="attr-text">+ matricule : VARCHAR(50) [UNIQUE]</text>
+    <text x="12" y="180" class="attr-text">+ role_description : VARCHAR(100)</text>
+    <text x="12" y="198" class="attr-text">+ can_view_all : INT = 0</text>
+    <text x="12" y="216" class="attr-text">+ can_edit_status : INT = 1</text>
+    <text x="12" y="234" class="attr-text">+ can_add_notes : INT = 1</text>
+
+    <line x1="0" y1="244" x2="270" y2="244" class="divider" />
+    <text x="12" y="262" class="attr-text">+ processClaim()</text>
+  </g>
+
+  <!-- CLASS 3: Admin -->
+  <g transform="translate(1180, 460)">
+    <rect width="270" height="180" class="class-box" />
+    <rect width="270" height="36" class="class-header-admin" />
+    <text x="135" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="135" y="30" class="header-title">Admin (admin)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text">+ username : VARCHAR(50) [UNIQUE]</text>
+    <text x="12" y="90" class="attr-text">+ password_hash : VARCHAR(255)</text>
+    <text x="12" y="108" class="attr-text">+ nom : VARCHAR(100)</text>
+    <text x="12" y="126" class="attr-text">+ prenom : VARCHAR(100)</text>
+    <text x="12" y="144" class="attr-text">+ email : VARCHAR(150)</text>
+
+    <line x1="0" y1="154" x2="270" y2="154" class="divider" />
+    <text x="12" y="170" class="attr-text">+ assignClaim() / manageUsers()</text>
+  </g>
+
+  <!-- CLASS 4: Claim -->
+  <g transform="translate(560, 120)">
+    <rect width="360" height="320" class="class-box-core" />
+    <rect width="360" height="38" class="class-header-core" />
+    <text x="180" y="16" class="header-stereotype">&lt;&lt;Central Entity / Table&gt;&gt;</text>
+    <text x="180" y="32" class="header-title">Claim (claims)</text>
+    
+    <text x="12" y="56" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="74" class="attr-text">+ claim_number : VARCHAR(30) [UNIQUE]</text>
+    <text x="12" y="92" class="attr-text fk">+ user_id : VARCHAR(36) [FK -&gt; users.id]</text>
+    <text x="12" y="110" class="attr-text">+ status : VARCHAR(60)</text>
+    <text x="12" y="128" class="attr-text fk">+ assigned_employee_id : VARCHAR(36) [FK -&gt; employees.id]</text>
+    <text x="12" y="146" class="attr-text">+ incident_date : VARCHAR(20)</text>
+    <text x="12" y="164" class="attr-text">+ incident_time : VARCHAR(10)</text>
+    <text x="12" y="182" class="attr-text">+ incident_location : TEXT</text>
+    <text x="12" y="200" class="attr-text">+ incident_description : TEXT</text>
+    <text x="12" y="218" class="attr-text">+ circumstances : TEXT</text>
+    <text x="12" y="236" class="attr-text">+ damages_observed : TEXT</text>
+    <text x="12" y="254" class="attr-text">+ witnesses : TEXT [NULL]</text>
+    <text x="12" y="272" class="attr-text">+ created_at / updated_at : DATETIME</text>
+
+    <line x1="0" y1="282" x2="360" y2="282" class="divider" />
+    <text x="12" y="302" class="attr-text">+ updateStatus() / assignEmployee()</text>
+  </g>
+
+  <!-- CLASS 5: Vehicle -->
+  <g transform="translate(50, 500)">
+    <rect width="280" height="260" class="class-box" />
+    <rect width="280" height="36" class="class-header" />
+    <text x="140" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="140" y="30" class="header-title">Vehicle (vehicles)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text fk">+ claim_id : VARCHAR(36) [FK -&gt; claims.id]</text>
+    <text x="12" y="90" class="attr-text">+ vehicle_type : VARCHAR(30)</text>
+    <text x="12" y="108" class="attr-text">+ brand : VARCHAR(100)</text>
+    <text x="12" y="126" class="attr-text">+ model : VARCHAR(100)</text>
+    <text x="12" y="144" class="attr-text">+ license_plate : VARCHAR(50)</text>
+    <text x="12" y="162" class="attr-text">+ year : INT</text>
+    <text x="12" y="180" class="attr-text">+ color : VARCHAR(50)</text>
+    <text x="12" y="198" class="attr-text">+ insurance_company : VARCHAR(100)</text>
+    <text x="12" y="216" class="attr-text">+ insurance_contract_number : VARCHAR(100)</text>
+  </g>
+
+  <!-- CLASS 6: ClaimParticipant -->
+  <g transform="translate(380, 500)">
+    <rect width="280" height="230" class="class-box" />
+    <rect width="280" height="36" class="class-header" />
+    <text x="140" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="140" y="30" class="header-title">ClaimParticipant</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text fk">+ claim_id : VARCHAR(36) [FK -&gt; claims.id]</text>
+    <text x="12" y="90" class="attr-text">+ role : VARCHAR(50) = 'TIERS'</text>
+    <text x="12" y="108" class="attr-text">+ full_name : VARCHAR(150)</text>
+    <text x="12" y="126" class="attr-text">+ phone : VARCHAR(30)</text>
+    <text x="12" y="144" class="attr-text">+ address : TEXT</text>
+    <text x="12" y="162" class="attr-text">+ insurance_company : VARCHAR(100)</text>
+    <text x="12" y="180" class="attr-text">+ insurance_contract_number : VARCHAR(100)</text>
+  </g>
+
+  <!-- CLASS 7: ClaimFile -->
+  <g transform="translate(710, 500)">
+    <rect width="270" height="220" class="class-box" />
+    <rect width="270" height="36" class="class-header" />
+    <text x="135" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="135" y="30" class="header-title">ClaimFile (claim_files)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text fk">+ claim_id : VARCHAR(36) [FK -&gt; claims.id]</text>
+    <text x="12" y="90" class="attr-text">+ category : VARCHAR(50)</text>
+    <text x="12" y="108" class="attr-text">+ file_name : VARCHAR(255)</text>
+    <text x="12" y="126" class="attr-text">+ file_path : TEXT</text>
+    <text x="12" y="144" class="attr-text">+ mime_type : VARCHAR(100)</text>
+    <text x="12" y="162" class="attr-text">+ file_size : INT</text>
+    <text x="12" y="180" class="attr-text">+ uploaded_at : DATETIME</text>
+  </g>
+
+  <!-- CLASS 8: ClaimNote -->
+  <g transform="translate(560, 800)">
+    <rect width="280" height="200" class="class-box" />
+    <rect width="280" height="36" class="class-header" />
+    <text x="140" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="140" y="30" class="header-title">ClaimNote (claim_notes)</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text fk">+ claim_id : VARCHAR(36) [FK -&gt; claims.id]</text>
+    <text x="12" y="90" class="attr-text">+ author_type : VARCHAR(20)</text>
+    <text x="12" y="108" class="attr-text">+ author_id : VARCHAR(36)</text>
+    <text x="12" y="126" class="attr-text">+ author_name : VARCHAR(150)</text>
+    <text x="12" y="144" class="attr-text">+ content : TEXT</text>
+    <text x="12" y="162" class="attr-text">+ created_at : DATETIME</text>
+  </g>
+
+  <!-- CLASS 9: ClaimStatusHistory -->
+  <g transform="translate(900, 800)">
+    <rect width="320" height="220" class="class-box" />
+    <rect width="320" height="36" class="class-header" />
+    <text x="160" y="16" class="header-stereotype">&lt;&lt;Entity / Table&gt;&gt;</text>
+    <text x="160" y="30" class="header-title">ClaimStatusHistory</text>
+    
+    <text x="12" y="54" class="attr-text pk">+ id : VARCHAR(36) [PK]</text>
+    <text x="12" y="72" class="attr-text fk">+ claim_id : VARCHAR(36) [FK -&gt; claims.id]</text>
+    <text x="12" y="90" class="attr-text">+ old_status : VARCHAR(60)</text>
+    <text x="12" y="108" class="attr-text">+ new_status : VARCHAR(60)</text>
+    <text x="12" y="126" class="attr-text">+ changed_by_type : VARCHAR(20)</text>
+    <text x="12" y="144" class="attr-text">+ changed_by_name : VARCHAR(150)</text>
+    <text x="12" y="162" class="attr-text">+ comment : TEXT</text>
+    <text x="12" y="180" class="attr-text">+ created_at : DATETIME</text>
+  </g>
+
+  <!-- RELATION LINES -->
+  <line x1="310" y1="220" x2="560" y2="220" class="relation-line" />
+  <text x="320" y="212" class="cardinality">1</text>
+  <text x="535" y="212" class="cardinality">0..*</text>
+  <text x="410" y="210" class="rel-label">Déclare &gt;</text>
+
+  <line x1="1180" y1="220" x2="920" y2="220" class="relation-line" />
+  <text x="1160" y="212" class="cardinality">0..1</text>
+  <text x="935" y="212" class="cardinality">0..*</text>
+  <text x="1020" y="210" class="rel-label">&lt; Traite / Attribué</text>
+
+  <line x1="620" y1="440" x2="620" y2="470" class="relation-line" />
+  <line x1="620" y1="470" x2="190" y2="470" class="relation-line" />
+  <line x1="190" y1="470" x2="190" y2="500" class="relation-line" />
+  <text x="628" y="455" class="cardinality">1</text>
+  <text x="198" y="492" class="cardinality">1..*</text>
+
+  <line x1="700" y1="440" x2="700" y2="470" class="relation-line" />
+  <line x1="700" y1="470" x2="520" y2="470" class="relation-line" />
+  <line x1="520" y1="470" x2="520" y2="500" class="relation-line" />
+  <text x="708" y="455" class="cardinality">1</text>
+  <text x="528" y="492" class="cardinality">0..*</text>
+
+  <line x1="780" y1="440" x2="780" y2="470" class="relation-line" />
+  <line x1="780" y1="470" x2="845" y2="470" class="relation-line" />
+  <line x1="845" y1="470" x2="845" y2="500" class="relation-line" />
+  <text x="788" y="455" class="cardinality">1</text>
+  <text x="853" y="492" class="cardinality">0..*</text>
+
+  <line x1="860" y1="440" x2="860" y2="760" class="relation-line" />
+  <line x1="860" y1="760" x2="700" y2="760" class="relation-line" />
+  <line x1="700" y1="760" x2="700" y2="800" class="relation-line" />
+  <text x="868" y="455" class="cardinality">1</text>
+  <text x="708" y="792" class="cardinality">0..*</text>
+
+  <line x1="900" y1="440" x2="900" y2="760" class="relation-line" />
+  <line x1="900" y1="760" x2="1060" y2="760" class="relation-line" />
+  <line x1="1060" y1="760" x2="1060" y2="800" class="relation-line" />
+  <text x="908" y="455" class="cardinality">1</text>
+  <text x="1068" y="792" class="cardinality">0..*</text>
+
+  </svg>

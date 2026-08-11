@@ -1,0 +1,260 @@
+<mxfile host="app.diagrams.net" modified="2026-08-11T21:29:05.378Z" agent="SILIA UML Generator" version="21.0.0">
+  <diagram id="SILIA-class-diagram" name="class-diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;image=data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1500&quot; height=&quot;1100&quot; viewBox=&quot;0 0 1500 1100&quot;&gt;
+  &lt;style&gt;
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+
+    .class-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 8; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.04)); }
+    .class-box-core { fill: #ffffff; stroke: #2563eb; stroke-width: 2.5; rx: 8; filter: drop-shadow(0 4px 8px rgba(37,99,235,0.08)); }
+    
+    .class-header { fill: #1e293b; rx: 6 6 0 0; }
+    .class-header-core { fill: #1d4ed8; rx: 6 6 0 0; }
+    .class-header-emp { fill: #4338ca; rx: 6 6 0 0; }
+    .class-header-admin { fill: #991b1b; rx: 6 6 0 0; }
+    
+    .header-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+    .header-stereotype { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-style: italic; fill: #cbd5e1; text-anchor: middle; }
+    
+    .attr-text { font-family: 'Consolas', 'Courier New', monospace; font-size: 11px; fill: #334155; }
+    .pk { font-weight: bold; fill: #0284c7; }
+    .fk { font-weight: bold; fill: #d97706; }
+    
+    .divider { stroke: #e2e8f0; stroke-width: 1.5; }
+    
+    .relation-line { stroke: #475569; stroke-width: 1.8; fill: none; }
+    .cardinality { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+    .rel-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-style: italic; fill: #64748b; }
+  &lt;/style&gt;
+
+  &lt;rect width=&quot;1500&quot; height=&quot;1100&quot; class=&quot;bg&quot; /&gt;
+
+  &lt;text x=&quot;50&quot; y=&quot;45&quot; class=&quot;title&quot;&gt;Diagramme de Classes (Class Diagram - Modèle SQL SILIA)&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;70&quot; class=&quot;subtitle&quot;&gt;Entités, attributs, types et relations issus exactement de schema.sql&lt;/text&gt;
+
+  &lt;!-- CLASS 1: User --&gt;
+  &lt;g transform=&quot;translate(50, 120)&quot;&gt;
+    &lt;rect width=&quot;260&quot; height=&quot;250&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;260&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;130&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;130&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;User (users)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text&quot;&gt;+ nom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ prenom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ email : VARCHAR(150) [UNIQUE]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ telephone : VARCHAR(30)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ adresse : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ password_hash : VARCHAR(255)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ is_active : INT = 1&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;198&quot; class=&quot;attr-text&quot;&gt;+ created_at : DATETIME&lt;/text&gt;
+
+    &lt;line x1=&quot;0&quot; y1=&quot;210&quot; x2=&quot;260&quot; y2=&quot;210&quot; class=&quot;divider&quot; /&gt;
+    &lt;text x=&quot;12&quot; y=&quot;230&quot; class=&quot;attr-text&quot;&gt;+ createClaim()&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 2: Employee --&gt;
+  &lt;g transform=&quot;translate(1180, 120)&quot;&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;280&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;36&quot; class=&quot;class-header-emp&quot; /&gt;
+    &lt;text x=&quot;135&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;135&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;Employee (employees)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text&quot;&gt;+ nom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ prenom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ email : VARCHAR(150) [UNIQUE]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ telephone : VARCHAR(30)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ password_hash : VARCHAR(255)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ matricule : VARCHAR(50) [UNIQUE]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ role_description : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;198&quot; class=&quot;attr-text&quot;&gt;+ can_view_all : INT = 0&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;216&quot; class=&quot;attr-text&quot;&gt;+ can_edit_status : INT = 1&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;234&quot; class=&quot;attr-text&quot;&gt;+ can_add_notes : INT = 1&lt;/text&gt;
+
+    &lt;line x1=&quot;0&quot; y1=&quot;244&quot; x2=&quot;270&quot; y2=&quot;244&quot; class=&quot;divider&quot; /&gt;
+    &lt;text x=&quot;12&quot; y=&quot;262&quot; class=&quot;attr-text&quot;&gt;+ processClaim()&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 3: Admin --&gt;
+  &lt;g transform=&quot;translate(1180, 460)&quot;&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;180&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;36&quot; class=&quot;class-header-admin&quot; /&gt;
+    &lt;text x=&quot;135&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;135&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;Admin (admin)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text&quot;&gt;+ username : VARCHAR(50) [UNIQUE]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ password_hash : VARCHAR(255)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ nom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ prenom : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ email : VARCHAR(150)&lt;/text&gt;
+
+    &lt;line x1=&quot;0&quot; y1=&quot;154&quot; x2=&quot;270&quot; y2=&quot;154&quot; class=&quot;divider&quot; /&gt;
+    &lt;text x=&quot;12&quot; y=&quot;170&quot; class=&quot;attr-text&quot;&gt;+ assignClaim() / manageUsers()&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 4: Claim --&gt;
+  &lt;g transform=&quot;translate(560, 120)&quot;&gt;
+    &lt;rect width=&quot;360&quot; height=&quot;320&quot; class=&quot;class-box-core&quot; /&gt;
+    &lt;rect width=&quot;360&quot; height=&quot;38&quot; class=&quot;class-header-core&quot; /&gt;
+    &lt;text x=&quot;180&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Central Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;180&quot; y=&quot;32&quot; class=&quot;header-title&quot;&gt;Claim (claims)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;56&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;74&quot; class=&quot;attr-text&quot;&gt;+ claim_number : VARCHAR(30) [UNIQUE]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;92&quot; class=&quot;attr-text fk&quot;&gt;+ user_id : VARCHAR(36) [FK -&amp;gt; users.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;110&quot; class=&quot;attr-text&quot;&gt;+ status : VARCHAR(60)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;128&quot; class=&quot;attr-text fk&quot;&gt;+ assigned_employee_id : VARCHAR(36) [FK -&amp;gt; employees.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;146&quot; class=&quot;attr-text&quot;&gt;+ incident_date : VARCHAR(20)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;164&quot; class=&quot;attr-text&quot;&gt;+ incident_time : VARCHAR(10)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;182&quot; class=&quot;attr-text&quot;&gt;+ incident_location : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;200&quot; class=&quot;attr-text&quot;&gt;+ incident_description : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;218&quot; class=&quot;attr-text&quot;&gt;+ circumstances : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;236&quot; class=&quot;attr-text&quot;&gt;+ damages_observed : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;254&quot; class=&quot;attr-text&quot;&gt;+ witnesses : TEXT [NULL]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;272&quot; class=&quot;attr-text&quot;&gt;+ created_at / updated_at : DATETIME&lt;/text&gt;
+
+    &lt;line x1=&quot;0&quot; y1=&quot;282&quot; x2=&quot;360&quot; y2=&quot;282&quot; class=&quot;divider&quot; /&gt;
+    &lt;text x=&quot;12&quot; y=&quot;302&quot; class=&quot;attr-text&quot;&gt;+ updateStatus() / assignEmployee()&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 5: Vehicle --&gt;
+  &lt;g transform=&quot;translate(50, 500)&quot;&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;260&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;140&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;140&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;Vehicle (vehicles)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text fk&quot;&gt;+ claim_id : VARCHAR(36) [FK -&amp;gt; claims.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ vehicle_type : VARCHAR(30)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ brand : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ model : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ license_plate : VARCHAR(50)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ year : INT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ color : VARCHAR(50)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;198&quot; class=&quot;attr-text&quot;&gt;+ insurance_company : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;216&quot; class=&quot;attr-text&quot;&gt;+ insurance_contract_number : VARCHAR(100)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 6: ClaimParticipant --&gt;
+  &lt;g transform=&quot;translate(380, 500)&quot;&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;230&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;140&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;140&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;ClaimParticipant&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text fk&quot;&gt;+ claim_id : VARCHAR(36) [FK -&amp;gt; claims.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ role : VARCHAR(50) = 'TIERS'&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ full_name : VARCHAR(150)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ phone : VARCHAR(30)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ address : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ insurance_company : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ insurance_contract_number : VARCHAR(100)&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 7: ClaimFile --&gt;
+  &lt;g transform=&quot;translate(710, 500)&quot;&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;220&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;270&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;135&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;135&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;ClaimFile (claim_files)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text fk&quot;&gt;+ claim_id : VARCHAR(36) [FK -&amp;gt; claims.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ category : VARCHAR(50)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ file_name : VARCHAR(255)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ file_path : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ mime_type : VARCHAR(100)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ file_size : INT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ uploaded_at : DATETIME&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 8: ClaimNote --&gt;
+  &lt;g transform=&quot;translate(560, 800)&quot;&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;200&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;280&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;140&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;140&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;ClaimNote (claim_notes)&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text fk&quot;&gt;+ claim_id : VARCHAR(36) [FK -&amp;gt; claims.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ author_type : VARCHAR(20)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ author_id : VARCHAR(36)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ author_name : VARCHAR(150)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ content : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ created_at : DATETIME&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- CLASS 9: ClaimStatusHistory --&gt;
+  &lt;g transform=&quot;translate(900, 800)&quot;&gt;
+    &lt;rect width=&quot;320&quot; height=&quot;220&quot; class=&quot;class-box&quot; /&gt;
+    &lt;rect width=&quot;320&quot; height=&quot;36&quot; class=&quot;class-header&quot; /&gt;
+    &lt;text x=&quot;160&quot; y=&quot;16&quot; class=&quot;header-stereotype&quot;&gt;&amp;lt;&amp;lt;Entity / Table&amp;gt;&amp;gt;&lt;/text&gt;
+    &lt;text x=&quot;160&quot; y=&quot;30&quot; class=&quot;header-title&quot;&gt;ClaimStatusHistory&lt;/text&gt;
+    
+    &lt;text x=&quot;12&quot; y=&quot;54&quot; class=&quot;attr-text pk&quot;&gt;+ id : VARCHAR(36) [PK]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;72&quot; class=&quot;attr-text fk&quot;&gt;+ claim_id : VARCHAR(36) [FK -&amp;gt; claims.id]&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;90&quot; class=&quot;attr-text&quot;&gt;+ old_status : VARCHAR(60)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;108&quot; class=&quot;attr-text&quot;&gt;+ new_status : VARCHAR(60)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;126&quot; class=&quot;attr-text&quot;&gt;+ changed_by_type : VARCHAR(20)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;144&quot; class=&quot;attr-text&quot;&gt;+ changed_by_name : VARCHAR(150)&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;162&quot; class=&quot;attr-text&quot;&gt;+ comment : TEXT&lt;/text&gt;
+    &lt;text x=&quot;12&quot; y=&quot;180&quot; class=&quot;attr-text&quot;&gt;+ created_at : DATETIME&lt;/text&gt;
+  &lt;/g&gt;
+
+  &lt;!-- RELATION LINES --&gt;
+  &lt;line x1=&quot;310&quot; y1=&quot;220&quot; x2=&quot;560&quot; y2=&quot;220&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;320&quot; y=&quot;212&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;535&quot; y=&quot;212&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+  &lt;text x=&quot;410&quot; y=&quot;210&quot; class=&quot;rel-label&quot;&gt;Déclare &amp;gt;&lt;/text&gt;
+
+  &lt;line x1=&quot;1180&quot; y1=&quot;220&quot; x2=&quot;920&quot; y2=&quot;220&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;1160&quot; y=&quot;212&quot; class=&quot;cardinality&quot;&gt;0..1&lt;/text&gt;
+  &lt;text x=&quot;935&quot; y=&quot;212&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+  &lt;text x=&quot;1020&quot; y=&quot;210&quot; class=&quot;rel-label&quot;&gt;&amp;lt; Traite / Attribué&lt;/text&gt;
+
+  &lt;line x1=&quot;620&quot; y1=&quot;440&quot; x2=&quot;620&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;620&quot; y1=&quot;470&quot; x2=&quot;190&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;190&quot; y1=&quot;470&quot; x2=&quot;190&quot; y2=&quot;500&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;628&quot; y=&quot;455&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;198&quot; y=&quot;492&quot; class=&quot;cardinality&quot;&gt;1..*&lt;/text&gt;
+
+  &lt;line x1=&quot;700&quot; y1=&quot;440&quot; x2=&quot;700&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;700&quot; y1=&quot;470&quot; x2=&quot;520&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;520&quot; y1=&quot;470&quot; x2=&quot;520&quot; y2=&quot;500&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;708&quot; y=&quot;455&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;528&quot; y=&quot;492&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+
+  &lt;line x1=&quot;780&quot; y1=&quot;440&quot; x2=&quot;780&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;780&quot; y1=&quot;470&quot; x2=&quot;845&quot; y2=&quot;470&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;845&quot; y1=&quot;470&quot; x2=&quot;845&quot; y2=&quot;500&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;788&quot; y=&quot;455&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;853&quot; y=&quot;492&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+
+  &lt;line x1=&quot;860&quot; y1=&quot;440&quot; x2=&quot;860&quot; y2=&quot;760&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;860&quot; y1=&quot;760&quot; x2=&quot;700&quot; y2=&quot;760&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;700&quot; y1=&quot;760&quot; x2=&quot;700&quot; y2=&quot;800&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;868&quot; y=&quot;455&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;708&quot; y=&quot;792&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+
+  &lt;line x1=&quot;900&quot; y1=&quot;440&quot; x2=&quot;900&quot; y2=&quot;760&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;900&quot; y1=&quot;760&quot; x2=&quot;1060&quot; y2=&quot;760&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;line x1=&quot;1060&quot; y1=&quot;760&quot; x2=&quot;1060&quot; y2=&quot;800&quot; class=&quot;relation-line&quot; /&gt;
+  &lt;text x=&quot;908&quot; y=&quot;455&quot; class=&quot;cardinality&quot;&gt;1&lt;/text&gt;
+  &lt;text x=&quot;1068&quot; y=&quot;792&quot; class=&quot;cardinality&quot;&gt;0..*&lt;/text&gt;
+
+  &lt;/svg&gt;;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1300" height="900" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

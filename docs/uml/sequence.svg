@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="1000" viewBox="0 0 1350 1000">
+  <style>
+    .bg { fill: #f8fafc; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 24px; font-weight: bold; fill: #0f172a; }
+    .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #475569; }
+
+    .participant-box { fill: #ffffff; stroke: #1e293b; stroke-width: 2; rx: 8; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.05)); }
+    .participant-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: bold; fill: #0f172a; text-anchor: middle; }
+    .participant-sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #64748b; text-anchor: middle; }
+    
+    .lifeline { stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 6 6; }
+    .activation { fill: #e2e8f0; stroke: #475569; stroke-width: 1.5; }
+    
+    .msg-line { stroke: #1e293b; stroke-width: 1.8; marker-end: url(#arrow-sync); }
+    .return-line { stroke: #2563eb; stroke-width: 1.5; stroke-dasharray: 4 4; marker-end: url(#arrow-async); }
+    .msg-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    .return-text { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #2563eb; }
+    
+    .group-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: bold; fill: #475569; }
+  </style>
+
+  <defs>
+    <marker id="arrow-sync" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-async" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1350" height="1000" class="bg" />
+
+  <text x="50" y="45" class="title">Diagramme de Séquence (Sequence Diagram)</text>
+  <text x="50" y="70" class="subtitle">Scénario: Déclaration de sinistre auto et mise à jour d'expertise par l'employé</text>
+
+  <!-- PARTICIPANTS & LIFELINES -->
+  <line x1="120" y1="140" x2="120" y2="940" class="lifeline" />
+  <g transform="translate(30, 90)">
+    <rect width="180" height="50" class="participant-box" />
+    <text x="90" y="22" class="participant-title">: Assuré</text>
+    <text x="90" y="38" class="participant-sub">Utilisateur web</text>
+  </g>
+
+  <line x1="380" y1="140" x2="380" y2="940" class="lifeline" />
+  <g transform="translate(290, 90)">
+    <rect width="180" height="50" class="participant-box" />
+    <text x="90" y="22" class="participant-title">: Client React UI</text>
+    <text x="90" y="38" class="participant-sub">Vite Single Page App</text>
+  </g>
+
+  <line x1="660" y1="140" x2="660" y2="940" class="lifeline" />
+  <g transform="translate(570, 90)">
+    <rect width="180" height="50" class="participant-box" />
+    <text x="90" y="22" class="participant-title">: Express API Backend</text>
+    <text x="90" y="38" class="participant-sub">server.ts / REST Router</text>
+  </g>
+
+  <line x1="940" y1="140" x2="940" y2="940" class="lifeline" />
+  <g transform="translate(850, 90)">
+    <rect width="180" height="50" class="participant-box" />
+    <text x="90" y="22" class="participant-title">: BDD SQL</text>
+    <text x="90" y="38" class="participant-sub">schema.sql (Tables)</text>
+  </g>
+
+  <line x1="1200" y1="140" x2="1200" y2="940" class="lifeline" />
+  <g transform="translate(1110, 90)">
+    <rect width="180" height="50" class="participant-box" />
+    <text x="90" y="22" class="participant-title">: Employé</text>
+    <text x="90" y="38" class="participant-sub">Gestionnaire</text>
+  </g>
+
+  <!-- ACTIVATION BARS -->
+  <rect x="115" y="170" width="10" height="300" class="activation" />
+  <rect x="375" y="175" width="10" height="290" class="activation" />
+  <rect x="655" y="240" width="10" height="200" class="activation" />
+  <rect x="935" y="270" width="10" height="150" class="activation" />
+
+  <rect x="1195" y="520" width="10" height="380" class="activation" />
+  <rect x="375" y="550" width="10" height="340" class="activation" />
+  <rect x="655" y="580" width="10" height="290" class="activation" />
+  <rect x="935" y="610" width="10" height="230" class="activation" />
+
+  <!-- MESSAGES -->
+
+  <!-- PHASE 1 -->
+  <text x="50" y="160" class="group-title">PHASE 1 : Saisie et Soumission du Sinistre Automobile</text>
+
+  <line x1="125" y1="180" x2="375" y2="180" class="msg-line" />
+  <text x="140" y="175" class="msg-text">1: Remplit formulaire V1/V2, date, lieu &amp; téléverse photos</text>
+
+  <line x1="385" y1="210" x2="450" y2="210" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="450" y1="210" x2="450" y2="230" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="450" y1="230" x2="385" y2="230" class="msg-line" />
+  <text x="395" y="225" class="msg-text">2: Validation côté client (Champs requis)</text>
+
+  <line x1="385" y1="250" x2="655" y2="250" class="msg-line" />
+  <text x="400" y="245" class="msg-text">3: POST /api/claims (JSON)</text>
+
+  <line x1="665" y1="280" x2="935" y2="280" class="msg-line" />
+  <text x="680" y="275" class="msg-text">4: INSERT INTO claims, vehicles, claim_files</text>
+
+  <line x1="935" y1="380" x2="665" y2="380" class="return-line" />
+  <text x="680" y="375" class="return-text">5: OK (claim_id, claim_number: SIN-2026-000001)</text>
+
+  <line x1="655" y1="410" x2="385" y2="410" class="return-line" />
+  <text x="400" y="405" class="return-text">6: 201 Created { success: true, claim }</text>
+
+  <line x1="375" y1="440" x2="125" y2="440" class="return-line" />
+  <text x="140" y="435" class="return-text">7: Affichage écran de confirmation avec N° Dossier</text>
+
+
+  <!-- PHASE 2 -->
+  <text x="50" y="510" class="group-title">PHASE 2 : Traitement d'Expertise et Mise à Jour de Statut par l'Employé</text>
+
+  <line x1="1195" y1="535" x2="385" y2="535" class="msg-line" />
+  <text x="800" y="530" class="msg-text">8: Sélectionne le dossier attribué dans son espace</text>
+
+  <line x1="385" y1="565" x2="655" y2="565" class="msg-line" />
+  <text x="400" y="560" class="msg-text">9: GET /api/claims/:id</text>
+
+  <line x1="665" y1="595" x2="935" y2="595" class="msg-line" />
+  <text x="680" y="590" class="msg-text">10: SELECT FROM claims, vehicles, claim_files, notes</text>
+
+  <line x1="935" y1="640" x2="665" y2="640" class="return-line" />
+  <text x="680" y="635" class="return-text">11: Données complètes du sinistre</text>
+
+  <line x1="655" y1="670" x2="385" y2="670" class="return-line" />
+  <text x="400" y="665" class="return-text">12: 200 OK (Claim Details)</text>
+
+  <line x1="1195" y1="710" x2="385" y2="710" class="msg-line" />
+  <text x="750" y="705" class="msg-text">13: Saisit note d'expertise &amp; change statut "En cours d'expertise"</text>
+
+  <line x1="385" y1="740" x2="655" y2="740" class="msg-line" />
+  <text x="400" y="735" class="msg-text">14: PATCH /api/claims/:id/status { status, comment }</text>
+
+  <line x1="665" y1="770" x2="935" y2="770" class="msg-line" />
+  <text x="680" y="765" class="msg-text">15: UPDATE claims SET status &amp; INSERT INTO claim_status_history</text>
+
+  <line x1="935" y1="810" x2="665" y2="810" class="return-line" />
+  <text x="680" y="805" class="return-text">16: OK (Transaction validée)</text>
+
+  <line x1="655" y1="840" x2="385" y2="840" class="return-line" />
+  <text x="400" y="835" class="return-text">17: 200 OK { success: true }</text>
+
+  <line x1="385" y1="870" x2="1195" y2="870" class="return-line" />
+  <text x="750" y="865" class="return-text">18: Confirmation du nouveau statut et mise à jour de l'affichage</text>
+
+  </svg>
